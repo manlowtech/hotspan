@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Welcome</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f0f0f,#1f1f1f,#000);
+color:white;
+overflow:hidden;
+}
+.container{
+text-align:center;
+padding:60px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+box-shadow:0 0 40px rgba(0,0,0,0.8);
+animation:fadeIn 2s ease;
+}
+
+h1{
+font-size:3rem;
+letter-spacing:3px;
+margin-bottom:20px;
+}
+
+.gold{
+background:linear-gradient(90deg,#d4af37,#f6e27a,#d4af37);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+p{
+font-size:1.2rem;
+opacity:0.9;
+margin-bottom:30px;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:1rem;
+cursor:pointer;
+background:linear-gradient(90deg,#d4af37,#f6e27a);
+color:black;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #d4af37;
+}
+
+.footer{
+margin-top:25px;
+font-size:0.9rem;
+opacity:0.7;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);} 
+to{opacity:1;transform:translateY(0);} 
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Welcome to <span class="gold">My World</span></h1>
+<p>A luxurious digital experience crafted with elegance.</p>
+<button class="btn">Enter</button>
+<div class="footer">Developed by <b>Manlow Charumbira</b></div>
+</div>
+
+</body>
+</html>
